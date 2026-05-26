@@ -1,0 +1,17 @@
+HOOK: The anti-focus afternoon drink that puts 20 minutes between you and your next prompt.
+
+SUBHEADLINE: For designers, founders, writers, and senior engineers who reach for Claude after four minutes of thinking — and want to be the one doing the thinking again.
+
+VALUE_PROP:
+- Pour at 3pm. The 20-minute timer starts. No tabs, no prompts.
+- By minute 12 the thought you would have outsourced shows up on its own.
+- After 30 days you stop reaching for the model first.
+
+CTA: Claim a founder carton
+
+SECONDARY_CTA: Read the 20-minute rule
+
+OBJECTIONS:
+- "Sounds like a placebo with a timer." → The timer alone fails; most people break it inside three minutes. The drink is the cue that makes the rule stick.
+- "I already meditate or take walks." → Walks pull you away from the work. This keeps you at the desk with the problem open in front of you.
+- "Isn't this just another nootropic with a different story?" → Every nootropic promises sharper focus. This one is built to do the opposite — slow the urge to prompt, not speed up output.

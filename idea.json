@@ -1,0 +1,140 @@
+{
+  "app_name": "wander_tonic",
+  "summary": "The first anti-focus afternoon ritual drink for AI-era knowledge workers who feel their taste and judgment atrophying because Claude does all the thinking.",
+  "tech_stack": "Next.js + TypeScript + Tailwind",
+  "trend": {
+    "name": "nootropics",
+    "duration_evidence": "Continuous coverage since ~2015 (Dave Asprey 'Bulletproof'); category has steadily grown through 2025 with functional mushroom and adaptogen drinks",
+    "carriers": [
+      "Dave Asprey",
+      "Andrew Huberman",
+      "Tim Ferriss",
+      "Ben Greenfield"
+    ],
+    "commercial_brands": [
+      "Onnit (Alpha Brain)",
+      "Magic Mind",
+      "Mind Lab Pro",
+      "Neuriva",
+      "Four Sigmatic",
+      "Thesis"
+    ],
+    "decade_thesis": "Knowledge-economy workers will keep seeking cognitive edge; remote/hybrid work and AI-augmented jobs increase pressure to optimize focus, making this category more relevant by 2036, not less."
+  },
+  "stage_2": {
+    "customer": "Knowledge workers aged 28-42 (designers, founders, writers, senior engineers) earning $120k+ who use Claude or ChatGPT daily for work and have started worrying out loud about being deskilled \u2014 they can name the moment last week they reached for an LLM after thinking for 4 minutes.",
+    "where": "r/ExperiencedDevs, r/ChatGPT, r/webdev, r/nosurf, r/Nootropics, Hacker News front page, Every / Stratechery / One Useful Thing comment sections, the Linus Lee + Andrej Karpathy + Patrick Collison corner of Twitter, Lenny's Newsletter Slack",
+    "pays_for": "Magic Mind subscription (~$69/mo), AG1 ($99/mo), ChatGPT Plus + Claude Pro ($40/mo combined), Headspace/Calm ($70/yr), Hobonichi/Baron Fig journals, Loom, Superhuman, espresso bar habits ($150+/mo)"
+  },
+  "stage_3": {
+    "real_posts": [
+      "https://www.reddit.com/r/webdev/comments/1shjvu4/the_age_of_cognitive_atrophy_is_here/",
+      "https://www.reddit.com/r/nosurf/comments/1rfklk0/i_use_ai_every_day_for_work_and_im_starting_to/",
+      "https://www.reddit.com/r/webdev/comments/1t13zls/ai_coding_tools_are_quietly_atrophying_our_skills/"
+    ],
+    "urgent": "They tried to do a hard creative or judgment task this week, reached for ChatGPT inside 10 minutes, and ended the day feeling like a worse version of themselves. The verified r/nosurf post says it exactly: 'Before AI I would wrestle with difficult questions for hours. Now my patience for that is maybe 10 minutes before I reach for ChatGPT.' This is happening every working day.",
+    "valuable": "The professional moat of a senior knowledge worker \u2014 taste, judgment, originality \u2014 is the only thing AI cannot yet commoditize. Losing it collapses their salary premium over a junior + Claude pair, which is roughly $80-150k/yr in lost compensation power over 3-5 years. They will pay $40-80/mo to defend that, far more than they pay for any existing nootropic."
+  },
+  "stage_4": {
+    "software": [
+      "Magic Mind \u2014 sells a 2oz 'limitless focus' shot, which is precisely the wrong promise; reinforces the over-optimization customers are trying to escape",
+      "Thesis \u2014 quiz-driven personalized nootropic stacks still anchored in 'more focus = better cognition' framing",
+      "Headspace / Calm \u2014 meditation apps, but they're another screen, and they target stress, not the AI-era deskilling problem specifically"
+    ],
+    "workarounds": [
+      "Phone-free walks (works, but inconsistent and easy to skip when a deadline hits)",
+      "Forced 'no-AI' hours or apps like Cold Turkey (white-knuckled, fails by lunch)",
+      "Analog journaling (Hobonichi, Baron Fig) \u2014 slow on-ramp, no clear before/after signal"
+    ],
+    "graveyard": "Nootrobox (now HVMN) pivoted from nootropic stacks to ketone esters because the focus-pill category never escaped a small biohacker niche. Recess shipped adaptogen seltzers in 2018 but positioned itself against stress, not against AI-era deskilling, and never connected to the knowledge-worker identity story. No one has yet sold a product whose explicit promise is to make you think LESS efficiently, on purpose."
+  },
+  "stage_5": {
+    "chosen_approach": "The first anti-focus afternoon ritual drink for AI-era knowledge workers \u2014 breaks the rule that every nootropic must promise sharper focus and faster execution.",
+    "killed_approaches": [
+      "The first taste-and-judgment supplement stack for AI-era knowledge workers \u2014 killed because it kept the incumbent capsule-stack format and still implicitly measures itself in cognitive output, which is the rule we need to break, not bend.",
+      "The first AI-driven mind-wander coach app \u2014 killed because the entire thesis is that screens and AI are the problem; shipping the medicine as another AI app would undermine the category from day one."
+    ]
+  },
+  "stage_6": {
+    "hypothesis": "We believe AI-era knowledge workers (designers, founders, writers, senior engineers earning $120k+ who use Claude or ChatGPT daily for work) will buy an anti-focus afternoon ritual drink because it breaks the rule that every nootropic must promise sharper focus and faster execution, better than Magic Mind, Thesis, and 'just take a walk.' We'll know we're right if we get 30 waitlist signups from one targeted post on Hacker News or r/ExperiencedDevs within 48h.",
+    "test_signal": "30 waitlist signups from one launch post on Hacker News or r/ExperiencedDevs within 48 hours of posting",
+    "test_deadline": "2026-05-28"
+  },
+  "_blue_ocean": {
+    "incumbent_category": "focus-and-productivity nootropic stacks \u2014 capsules, 2oz shots, and functional-mushroom drinks all selling 'sharper focus' to knowledge workers",
+    "top_players": [
+      "Magic Mind \u2014 2oz green 'productivity shot' positioned as a daily focus upgrade",
+      "Alpha Brain (Onnit) \u2014 Joe Rogan-era memory & focus capsule, the legacy nootropic",
+      "Thesis \u2014 quiz-driven personalized nootropic blends for executive function",
+      "Mind Lab Pro \u2014 'universal nootropic' capsule selling stacked cognitive performance",
+      "Four Sigmatic \u2014 lion's mane and functional mushroom coffees marketed as clean focus"
+    ],
+    "shared_rule": "A cognition product must promise sharper focus and faster output \u2014 the only legitimate metric is more work done per hour.",
+    "errc": {
+      "eliminate": [
+        "the 'limitless focus' promise",
+        "lab-coat / biohacker aesthetic",
+        "stimulant load",
+        "spreadsheet-tracked dosing rituals"
+      ],
+      "reduce": [
+        "caffeine",
+        "capsule-and-stack format pressure",
+        "claims of measurable IQ/working-memory lift"
+      ],
+      "raise": [
+        "aesthetic warmth and analog ritual quality",
+        "permission to slow down without guilt",
+        "identity signaling among AI-literate professionals"
+      ],
+      "create": [
+        "a category whose explicit promise is to protect taste, judgment, and wandering attention \u2014 the cognitive faculties AI cannot replicate \u2014 by making the drinker LESS mechanically productive for 90 minutes a day on purpose"
+      ]
+    },
+    "human_version": "A canned afternoon tonic with a low-stim adaptogen blend (L-theanine, ashwagandha, lion's mane, a touch of magnesium), beautifully analog packaging, sold DTC via a single landing page. No app, no tracker, no quiz. One SKU, one ritual: 3pm, no screens, sip it, let your mind drift for 20 minutes.",
+    "ai_version": "An AI agent that watches your Claude/ChatGPT usage patterns, detects over-reliance moments, intervenes with deliberately hard non-googleable prompts, and schedules 'boredom windows' in your calendar. Could only exist with AI because the diagnosis (over-prompting) requires observing your private LLM transcripts.",
+    "chosen_version": "human",
+    "version_reason": "The contrarian thesis is that AI itself is the problem \u2014 so the medicine cannot be another AI product on another screen, or it secretly cancels the category. A physical, analog can is the most credible delivery vehicle for an anti-AI cognition story."
+  },
+  "_runners_up": [
+    {
+      "trend": "longevity",
+      "summary": "The first gifted-by-adult-children longevity protocol for aging parents \u2014 breaks the rule that longevity is a self-purchase by wealthy biohackers, by repositioning AG1/Function-style bundles as a Gen-X-to-Boomer love gesture."
+    },
+    {
+      "trend": "gut health",
+      "summary": "The first dinner-table fermented condiment for couples and families \u2014 breaks the rule that gut health must arrive as a solo morning beverage, by moving the category from individual measurement to shared evening ritual."
+    }
+  ],
+  "_validate_raw_head": "{\"survivors\":[{\"term\":\"longevity\",\"duration_evidence\":\"Sustained growth since at least 2022 with Peter Attia's 'Outlive' (March 2023) hitting #1 NYT bestseller and Bryan Johnson's Blueprint protocol going viral 2023-2025\",\"carriers\":[\"Bryan Johnson (Blueprint)\",\"Peter Attia\",\"David Sinclair\",\"Andrew Huberman\",\"Rhonda Patrick\"],\"commercial_brands\":[\"AG1 / Athletic Greens\",\"Thorne\",\"Function Health\",\"Tally Health\",\"Lifeforce\",\"Elysium Health\"],\"decade_thesis\":\"Aging is a permanent human condition; baby boomers and Gen X are aging into the wealthiest spending years through 2036, and longevity science (senolytics, epigenetic clocks) is on a multi-decade research arc.\"},{\"term\":\"gut health\",\"duration_evidence\":\"Sustained trend since ~2018, accelerated by Tim Spector's ZOE launch (2018-2019) and Will Bulsiewicz's 'Fiber Fueled' (2020); functional sodas category growth 2021-2025\",\"carriers\":[\"Tim Spector (ZOE)\",\"Will Bulsiewicz\",\"Mark Hyman\",\"Robynne Chutkan\"],\"commercial_brands\":[\"Seed Health\",\"Olipop\",\"Poppi\",\"Culturelle\",\"ZOE\",\"Pendulum\"],\"decade_thesis\":\"Microbiome science is in early innings with ongoing research linking gut to immunity, mood, and metabolism; functional beverages are replacing soda as a structural category shift.\"},{\"term\":\"nootropics\",\"duration_evidence\":\"Continuous coverage since ~2015 (Dave Asprey 'Bulletproof'); category has steadily grown through 2025 with functional mushroom and adaptogen drinks\",\"carriers\":[\"Dave Asprey\",\"Andrew Huberman\",\"Tim Ferriss\",\"",
+  "_killed_at_validation": [
+    {
+      "term": "mitochondria",
+      "failed_filter": "carrier",
+      "reason": "While Rhonda Patrick references mitochondria heavily, it is not a standalone consumer trend with dedicated carriers and brands -- it's a scientific construct underneath sauna, cold, NAD, and red light. No discrete 'mitochondria' product category exists with named commercial brands."
+    },
+    {
+      "term": "blue light",
+      "failed_filter": "decade",
+      "reason": "Trend peaked around 2018-2020; Apple's built-in Night Shift, iOS sleep mode, and softwarized solutions have absorbed the use case. Blue-light glasses brands (Felix Gray, Gunnar) plateaued and the AAO disputed the eye-strain claims. Unlikely to be a live consumer category in 2036."
+    },
+    {
+      "term": "dopamine fasting",
+      "failed_filter": "duration",
+      "reason": "Spiked late 2019 via Cameron Sepah's Silicon Valley framing and Anna Lembke's 'Dopamine Nation' (2021), but interest collapsed by 2022-2023. Has not sustained 2+ years of growth; commercial brand layer never materialized."
+    },
+    {
+      "term": "methylene blue",
+      "failed_filter": "duration",
+      "reason": "Mainstream consumer interest is largely 2024-2025 phenomenon driven by RFK Jr. and Joe Rogan mentions plus Mel Gibson tongue-staining clips. Has not sustained 2+ years of growth; commercial brand layer is mostly research-chemical and biohacker compounders, not durable consumer brands."
+    },
+    {
+      "term": "oral microbiome",
+      "failed_filter": "duration",
+      "reason": "Category entrants Bristle (2021) and Lumineux exist, but mainstream search and podcast attention only meaningfully arrived in 2024. Does not meet the 2-year sustained growth threshold and lacks broad carrier coverage outside niche dental influencers."
+    }
+  ],
+  "_total_evaluated": 20,
+  "_total_killed": 5,
+  "_kill_report": "# Trend Builder kills -- 2026-05-26 23:24\n\nValidated 20 candidates. 15 survived, 5 killed.\n\n## Killed at validation\n\n- **mitochondria** -- carrier: While Rhonda Patrick references mitochondria heavily, it is not a standalone consumer trend with dedicated carriers and brands -- it's a scientific construct underneath sauna, cold, NAD, and red light. No discrete 'mitochondria' product category exists with named commercial brands.\n- **blue light** -- decade: Trend peaked around 2018-2020; Apple's built-in Night Shift, iOS sleep mode, and softwarized solutions have absorbed the use case. Blue-light glasses brands (Felix Gray, Gunnar) plateaued and the AAO disputed the eye-strain claims. Unlikely to be a live consumer category in 2036.\n- **dopamine fasting** -- duration: Spiked late 2019 via Cameron Sepah's Silicon Valley framing and Anna Lembke's 'Dopamine Nation' (2021), but interest collapsed by 2022-2023. Has not sustained 2+ years of growth; commercial brand layer never materialized.\n- **methylene blue** -- duration: Mainstream consumer interest is largely 2024-2025 phenomenon driven by RFK Jr. and Joe Rogan mentions plus Mel Gibson tongue-staining clips. Has not sustained 2+ years of growth; commercial brand layer is mostly research-chemical and biohacker compounders, not durable consumer brands.\n- **oral microbiome** -- duration: Category entrants Bristle (2021) and Lumineux exist, but mainstream search and podcast attention only meaningfully arrived in 2024. Does not meet the 2-year sustained growth threshold and lacks broad carrier coverage outside niche dental influencers."
+}

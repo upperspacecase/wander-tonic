@@ -1,0 +1,11 @@
+PRINCIPLE 1: Aha! Moment
+  Why it fits: HN and r/ExperiencedDevs visitors decide within ~5 seconds whether a page is naming a real feeling they have, and only a recognition strike ("that's me") is strong enough to overcome their default scroll-past-and-dismiss reflex on consumer-product landing pages.
+  How to apply: Make the page's first visible line a diagnostic sentence about *them*, not the product — e.g. "You reached for Claude after thinking for four minutes. You can't remember the last paragraph you wrote unaided." — rendered above any logo, brand name, product image, or CTA.
+
+PRINCIPLE 2: Curiosity Gap
+  Why it fits: "Anti-focus afternoon drink" directly contradicts the existing drink category (coffee, nootropics, Yerba all promise focus), and HN/Reddit posts only earn the click-through when the title creates an unresolved contradiction the reader needs to scroll to resolve.
+  How to apply: Write the H1 as a deliberate category violation with no explanatory subhead above the fold — e.g. "The first drink engineered to make you worse at thinking fast." — forcing the visitor to scroll one screen to learn what that means before any signup field appears.
+
+PRINCIPLE 3: Noble Edge Effect
+  Why it fits: This audience is explicitly hostile to engagement-maximizing brands and consumer DTC pitches, so positioning the product as a deliberate counterweight to AI-era cognitive atrophy (not a wellness or productivity SKU) is what earns the moral credit needed to neutralize the Reactance any "buy this drink" page triggers in r/ExperiencedDevs.
+  How to apply: Put a signed founder paragraph immediately above the email field stating what the brand *refuses* to be — "no caffeine, no nootropics, no focus claims; this exists because we noticed we'd stopped being able to sit with a hard problem, and we want that back" — and link the founder's name to a public manifesto, not a product page.
